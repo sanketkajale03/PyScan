@@ -1,0 +1,13 @@
+Target: 3.6.74.131
+Scan time: 2026-12-30 12:26:18.392710
+
+Port 25: OPEN - SMTP
+Port 53: OPEN - DNS
+Port 80: OPEN - HTTP
+Port 110: OPEN - POP3
+Port 143: OPEN - IMAP
+Port 443: OPEN - HTTPS
+Port 465: OPEN - Unknown Service
+Port 587: OPEN - Unknown Service
+Port 993: OPEN - Unknown Service
+Port 995: OPEN - Unknown Service
